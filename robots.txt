@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pack3embalagens.com.br/sitemap.xml
